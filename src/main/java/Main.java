@@ -15,11 +15,11 @@ static void main() {
 
 
     List<Anstalld> anstallda = new ArrayList<>();
-    anstallda.add(new Anstalld(101, "Anna", "Andersson", it, kort1));
-    anstallda.add(new Anstalld(102, "Erik", "Eriksson", it, kort2));
-    anstallda.add(new Anstalld(103, "Maria", "Nilsson", ekonomi, kort3));
-    anstallda.add(new Anstalld(104, "Johan", "Svensson", hr, null));
-    anstallda.add(new Anstalld(105, "Sara", "Lindqvist", it, null));
+    anstallda.add(new Anstalld(101, "Lion", "El Jonson", it, kort1));
+    anstallda.add(new Anstalld(102, "Leman", "Russ", it, kort2));
+    anstallda.add(new Anstalld(103, "Rogal", "Dorn", ekonomi, kort3));
+    anstallda.add(new Anstalld(104, "Konrad", "Curze", hr, null));
+    anstallda.add(new Anstalld(105, "Lorgar", "Aurelian", it, null));
 
 
     IO.println("LISTA ÖVER ANSTÄLLDA:");
